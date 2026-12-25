@@ -1,0 +1,1 @@
+{"description":"Conservative anti-lottery paper-trading bot for make.fun predicted-stocks-week-01 (MPPM gamma=10). Node stdlib only.","engines":{"node":">=20"},"name":"veynord-predicted-stocks-week-01","private":true,"scripts":{"dry":"node bot.mjs --dry-run","simulate":"node bot.mjs --simulate 3","test":"node --test test/bot.test.mjs"},"type":"module","version":"0.1.0"}
